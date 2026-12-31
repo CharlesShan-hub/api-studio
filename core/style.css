@@ -1,0 +1,60 @@
+/* ====== 全局主题入口 ====== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 深色主题 token（对齐现有调试台 one-dark 配色） */
+:root {
+  --bg: #0d1826;
+  --panel: #10202e;
+  --panel-2: #152a3b;
+  --edge: #24455f;
+  --edge-soft: #1b3042;
+  --text: #d7e3ee;
+  --muted: #9fb4c8;
+  --faint: #5f748a;
+  --accent: #2e8bc0;
+  --accent-deep: #2e6b8a;
+  --green: #1f6e46;
+  --red: #e8b4b4;
+  --red-bg: #2a1a1a;
+  --red-edge: #8a3b3b;
+  --yellow: #e5c07b;
+  --blue: #61afef;
+  /* JSON 高亮配色（one dark 风） */
+  --j-key: #61afef;
+  --j-str: #98c379;
+  --j-num: #d19a66;
+  --j-lit: #e5c07b;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  font-size: 13px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* 深色滚动条 */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #24455f;
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* 等宽字体（JSON / 表格 / 路径） */
+code,
+.mono {
+  font-family: Consolas, "SF Mono", monospace;
+}

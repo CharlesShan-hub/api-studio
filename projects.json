@@ -1,0 +1,7 @@
+{
+  "defaultProject": "hehuan",
+  "projects": [
+    { "id": "demo", "label": "Demo 示例", "backend": "localhost:7002", "swaggerPath": "/v3/api-docs" },
+    { "id": "hehuan", "label": "Hehuan 合环", "backend": "localhost:7001", "swaggerPath": "/v3/api-docs" }
+  ]
+}
